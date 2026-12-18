@@ -1,0 +1,9 @@
+{
+  "hosting": {
+    "public": "hosting-empty",
+    "ignore": ["**/*"],
+    "rewrites": [
+      { "source": "**", "run": { "serviceId": "pmpia", "region": "asia-northeast3" } }
+    ]
+  }
+}

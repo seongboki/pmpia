@@ -1,0 +1,12 @@
+.git
+data/
+tests/
+tools/
+docs/
+.claude/
+*.bat
+*.log
+.env
+*.env
+외부접속주소.txt
+node_modules/

@@ -1,0 +1,7 @@
+# Litestream 설정 (컨테이너 안 /etc/litestream.yml)
+#  LITESTREAM_REPLICA_URL 예: gs://pmpia-data-<프로젝트ID>/db
+#  Cloud Run 에서는 서비스 계정 권한으로 접속하므로 키 파일이 필요 없음
+dbs:
+  - path: ${PMPIA_DATA_DIR}/pmpia.db
+    replica:
+      url: ${LITESTREAM_REPLICA_URL}
