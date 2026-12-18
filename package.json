@@ -1,0 +1,13 @@
+{
+  "name": "pmpia-server",
+  "version": "12.0.0",
+  "description": "PMPia 사업관리 - 다중 사용자 서버판 (Node.js 내장 SQLite, 외부 의존성 없음)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
